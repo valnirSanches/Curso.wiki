@@ -6,3 +6,5 @@ ex.: <br>
      let up = texto=> texto.toUpperCase() <br>
      console.log(`Ei... ${up('cuidado')}!`)
 
+
+
